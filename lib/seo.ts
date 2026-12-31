@@ -109,10 +109,6 @@ export const SEO_PAGES: Record<string, [string, string]> = {
     "Jennifer Beqaj | Palm Beach Real Estate",
     "Meet Jennifer Beqaj of Linda R. Olsson, Inc., Realtor in Palm Beach, Florida."
   ],
-  "/about-us/our-team/shana-bickwid": [
-    "Shana Bickwid | Palm Beach Real Estate",
-    "Meet Shana Bickwid of Linda R. Olsson, Inc., Realtor in Palm Beach, Florida."
-  ],
   "/about-us/our-team/dale-coudert": [
     "Dale Coudert | Palm Beach Real Estate",
     "Meet Dale Coudert of Linda R. Olsson, Inc., Realtor in Palm Beach, Florida."

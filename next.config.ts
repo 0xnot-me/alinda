@@ -103,7 +103,19 @@ const nextConfig: NextConfig = {
     ];
   },
   async redirects() {
-    return [{ source: "/about", destination: "/about-us", permanent: true }];
+    return [
+      { source: "/about", destination: "/about-us", permanent: true },
+      {
+        source: "/about-us/our-team/shana-bickwid",
+        destination: "/about-us/our-team",
+        permanent: true,
+      },
+      {
+        source: "/about-us/our-team/shana-bickwid/",
+        destination: "/about-us/our-team",
+        permanent: true,
+      },
+    ];
   },
   async rewrites() {
     return [
