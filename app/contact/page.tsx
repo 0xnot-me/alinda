@@ -170,7 +170,7 @@ export default function ContactPage() {
                     <div>
                       <h3 className="text-2xl font-semibold mb-1">Office Location</h3>
                       <p className="text-xl text-gray-600 mb-1">Linda R. Olsson, Inc., Realtor</p>
-                      <p className="text-xl text-gray-600 mb-1">211A Royal Poinciana Way</p>
+                      <p className="text-xl text-gray-600 mb-1">235 South County Road, #201</p>
                       <p className="text-xl text-gray-600">Palm Beach, FL 33480</p>
                     </div>
                   </div>
@@ -285,7 +285,7 @@ export default function ContactPage() {
             </h2>
             <div className="h-[400px] w-full rounded-lg overflow-hidden shadow-lg">
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3567.4095637728366!2d-80.03697362424823!3d26.624694433469255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d8d6e9dcd08c9f%3A0xdd8debdb153b1325!2sLinda%20R.%20Olsson%2C%20Inc.%2C%20Realtor!5e0!3m2!1sen!2sus!4v1726347025566!5m2!1sen!2sus"
+                src="https://www.google.com/maps?q=235+South+County+Road,+%23201,+Palm+Beach,+FL+33480&z=16&output=embed"
                 width="100%" 
                 height="100%" 
                 style={{ border: 0 }} 
@@ -295,7 +295,7 @@ export default function ContactPage() {
               ></iframe>
             </div>
             <div className="text-center mt-2 text-gray-600">
-              <p><strong>Our exact location: 211A Royal Poinciana Way</strong>, Palm Beach, FL 33480</p>
+              <p><strong>Our exact location: 235 South County Road, #201</strong>, Palm Beach, FL 33480</p>
             </div>
           </div>
         </section>

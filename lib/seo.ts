@@ -15,7 +15,7 @@ export const SEO_PAGES: Record<string, [string, string]> = {
   ],
   "/contact": [
     "Contact Linda R. Olsson | Palm Beach Real Estate",
-    "Contact Linda R. Olsson, Inc., Realtor at 211A Royal Poinciana Way, Palm Beach, Florida. Call the office at (561) 820-9195."
+    "Contact Linda R. Olsson, Inc., Realtor at 235 South County Road, #201, Palm Beach, Florida. Call the office at (561) 820-9195."
   ],
   "/north-end-palm-beach-real-estate": [
     "North End Palm Beach Homes",
@@ -108,10 +108,6 @@ export const SEO_PAGES: Record<string, [string, string]> = {
   "/about-us/our-team/jennifer-beqaj": [
     "Jennifer Beqaj | Palm Beach Real Estate",
     "Meet Jennifer Beqaj of Linda R. Olsson, Inc., Realtor in Palm Beach, Florida."
-  ],
-  "/about-us/our-team/shana-bickwid": [
-    "Shana Bickwid | Palm Beach Real Estate",
-    "Meet Shana Bickwid of Linda R. Olsson, Inc., Realtor in Palm Beach, Florida."
   ],
   "/about-us/our-team/dale-coudert": [
     "Dale Coudert | Palm Beach Real Estate",
