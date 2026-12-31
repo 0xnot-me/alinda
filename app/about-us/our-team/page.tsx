@@ -114,7 +114,7 @@ export default function TeamPage() {
                       <p className="text-green-900 text-lg">Office: <a href="tel:5618209195" className="hover:underline">(561) 820-9195</a></p>
                       <p className="text-green-900 text-lg">Cell: <a href="tel:5613294044" className="hover:underline">(561) 329-4044</a></p>
                       <p className="text-green-900 text-lg"><a href="mailto:linda@lindaolsson.com" className="hover:underline">Linda@LindaOlsson.com</a></p>
-                      <p className="text-gray-700 text-lg mt-2">211A Royal Poinciana Way</p>
+                      <p className="text-gray-700 text-lg mt-2">235 South County Road, #201</p>
                       <p className="text-gray-700 text-lg">Palm Beach, FL 33480</p>
                     </div>
                     <Link href="/about-us" className="text-green-900 hover:underline block mt-2 text-lg">

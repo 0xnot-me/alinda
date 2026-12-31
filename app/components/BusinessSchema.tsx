@@ -6,7 +6,7 @@ const schema = {
       name: "Linda R. Olsson, Inc., Realtor", url: `${SITE_URL}/`,
       logo: `${SITE_URL}/flogo.svg`, image: `${SITE_URL}/linda.jpg`,
       telephone: "+1-561-820-9195", email: "Linda@LindaOlsson.com",
-      address: { "@type": "PostalAddress", streetAddress: "211A Royal Poinciana Way",
+      address: { "@type": "PostalAddress", streetAddress: "235 South County Road, #201",
         addressLocality: "Palm Beach", addressRegion: "FL", postalCode: "33480", addressCountry: "US" },
       areaServed: { "@type": "City", name: "Palm Beach, Florida" },
       founder: { "@id": `${SITE_URL}/#linda` },

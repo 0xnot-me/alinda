@@ -229,7 +229,7 @@ export default function MLSSearchPage() {
               <h4 className="footer-heading">Contact Us</h4>
               <p className="footer-text">(561) 820-9195</p>
               <p className="footer-text">linda@lindaolsson.com</p>
-              <p className="footer-text">101 Bradley Place</p>
+              <p className="footer-text">235 South County Road, #201</p>
               <p className="footer-text">Palm Beach, FL 33480</p>
             </div>
           </div>
